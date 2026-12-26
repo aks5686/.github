@@ -12,9 +12,9 @@
 
 ## Hi, I'm Ayush Kumar Sethi
 
-Mobile Technical Architect with 15+ years across iOS, Android, React Native & Flutter. I design and ship production mobile systems — most recently architecting **Outline VPN**, a globally deployed, security-audited open-source VPN serving millions of users.
+Mobile Technical Architect with 15+ years across iOS, Android, React Native & Flutter. I design and ship production mobile systems — including **Outline VPN**, a globally deployed, security-audited open-source VPN serving millions of users. I'm now Lead Mobile Application Developer at **TutorCloud**.
 
-Currently building **[Syzygy](https://github.com/Syzygy-Hub)** — a cross-platform mobile ecosystem of UI, extension, and core service libraries, plus starter templates, spanning all four major mobile stacks.
+Creator and maintainer of **[Syzygy](https://syzygy-hub.github.io)** — an open-source mobile framework of 20 libraries in five layers (Foundation, Core, Services, UI and AI), plus app templates and example apps for iOS, Android, React Native and Flutter. [Code on GitHub](https://github.com/Syzygy-Hub).
 
 - 🏗️ **Architecture** — Clean Architecture, MVVM, dependency injection, CI/CD pipelines
 - 📱 **Platforms** — Swift/SwiftUI, Kotlin/Jetpack Compose, React Native/TypeScript, Flutter/Dart
