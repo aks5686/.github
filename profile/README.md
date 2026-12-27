@@ -5,10 +5,7 @@
 [![Flutter](https://img.shields.io/badge/Flutter-Dart-02569B?style=flat&logo=flutter&logoColor=white)](https://github.com/Syzygy-Hub/syzygy-ui-flutter)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aks5686-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/aks5686)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aks5686/aks5686.github.io/main/assets/images/cover/AKS-LinkedIn-Cover.webp">
-  <img src="https://raw.githubusercontent.com/aks5686/aks5686.github.io/main/assets/images/cover/AKS-LinkedIn-Cover-Light.webp" alt="AKS" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/aks5686/aks5686.github.io/main/assets/images/cover/AKS-LinkedIn-Cover.webp" alt="AKS" width="100%">
 
 ## Hi, I'm Ayush Kumar Sethi
 
